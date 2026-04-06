@@ -1,183 +1,229 @@
-# ⚙️ Predictive Maintenance System (ANN + Streamlit)
+# 🚀 AI-Powered Predictive Maintenance System (ANN + LSTM + Streamlit)
 
-This project delivers an intelligent Predictive Maintenance system built with Machine Learning and Deep Learning techniques. It automatically identifies whether data is meant for failure classification or RUL prediction and trains the appropriate model—ANN for static sensor data and LSTM for time-series sequences. Using Adam Optimization and Early Stopping, the system achieves strong performance with high Recall, high R², and low RMSE. The integrated Streamlit interface allows users to upload datasets, train models, and generate real-time failure risk or RUL predictions, making it a complete AI solution for Industry 4.0 machinery maintenance.
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-ANN%20%7C%20LSTM-blueviolet?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Framework-Streamlit-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Deep%20Learning-TensorFlow-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
+</p>
 
 ---
 
-## 🎯 Purpose
-To build an **AI-driven maintenance system** capable of:
+## 🌟 Project Overview
 
-- Predicting machine failure (classification)
-- Estimating Remaining Useful Life (RUL) (regression)
-- Supporting both ANN and LSTM deep learning models
-- Offering real-time sensor-based predictions through an intuitive web UI
+This project presents an **intelligent Predictive Maintenance System** built using **Machine Learning and Deep Learning techniques**.
+
+The system automatically identifies whether the uploaded dataset is for:
+- **Failure Classification**, or
+- **Remaining Useful Life (RUL) Prediction**
+
+Based on this detection, it trains:
+- **ANN (Artificial Neural Network)** for static sensor data  
+- **LSTM (Long Short-Term Memory)** for time-series data  
+
+With optimization techniques like **Adam Optimizer** and **Early Stopping**, the system achieves strong performance with:
+- High Recall  
+- High R² Score  
+- Low RMSE  
+
+An interactive **Streamlit interface** enables dataset upload, model training, and real-time predictions.
+
+---
+
+## 🎯 Objective
+
+✔ Predict machine failure (classification)  
+✔ Estimate Remaining Useful Life (RUL) (regression)  
+✔ Support ANN and LSTM models  
+✔ Enable real-time predictions via web UI  
+
+---
+
+## 🏗️ System Architecture
+
+![Flowchart](https://github.com/user-attachments/assets/e52089b4-b49d-4305-9122-de6b60345064)
+
+### 🔍 Architecture Highlights
+
+- Automatic dataset detection (AI4I / NASA C-MAPSS)  
+- ANN model for classification tasks  
+- LSTM model for regression tasks  
+- Streamlit-based interactive interface  
+- Real-time prediction system  
 
 ---
 
 ## 🧠 Core Features
 
-✅ **Dataset Auto-Detection**  
-✔ Detects whether the uploaded dataset is AI4I (classification) or NASA C-MAPSS (RUL regression)
+### 🔹 Dataset Auto-Detection
+- Detects dataset type automatically  
+- Switches between classification and regression  
 
-✅ **ANN Model for Failure Classification**  
-✔ Trains using Adam optimizer, multiple hidden layers, and early stopping  
+---
 
-✅ **LSTM Model for RUL Regression**  
-✔ Automatically processes sequence data for life prediction  
+### 🔹 ANN Model (Failure Classification)
+- Multi-layer neural network  
+- Adam optimizer  
+- Early stopping  
 
-✅ **Interactive Web Interface (Streamlit)**  
-✔ Dataset upload  
-✔ Model training  
-✔ Real-time prediction using sliders  
+---
 
-✅ **Performance Metrics**  
-✔ Accuracy, Precision, Recall (Classification)  
-✔ R², RMSE (Regression)  
+### 🔹 LSTM Model (RUL Prediction)
+- Handles sequential data  
+- Learns temporal patterns  
+- Predicts Remaining Useful Life  
+
+---
+
+### 🔹 Interactive Web Interface (Streamlit)
+- Upload dataset  
+- Train model  
+- Real-time prediction using sliders  
+
+---
+
+### 🔹 Performance Metrics
+
+| Task | Metrics |
+|------|--------|
+| Classification | Accuracy, Precision, Recall |
+| Regression | R² Score, RMSE |
 
 ---
 
 ## ⚙️ Technologies Used
 
-### 🔹 Machine Learning & Deep Learning  
-- **TensorFlow / Keras** — ANN & LSTM architecture  
-- **scikit-learn** — preprocessing, metrics  
-
-### 🔹 Data Processing  
-- **pandas**, **numpy**
-
-### 🔹 Web Deployment  
-- **Streamlit**
-
-### 🔹 Visualization  
-- **matplotlib**, **seaborn**
-
-### 🔹 Optimization  
-- **Adam optimizer**
-
----
-### Project Flowchart
-<img width="1000" height="900" alt="flowchart" src="https://github.com/user-attachments/assets/e52089b4-b49d-4305-9122-de6b60345064" />
+| Category | Tools |
+|----------|------|
+| Machine Learning / Deep Learning | TensorFlow, Keras |
+| Data Processing | pandas, numpy |
+| Visualization | matplotlib, seaborn |
+| Web Deployment | Streamlit |
+| Optimization | Adam Optimizer |
 
 ---
 
-## 📂 Project Structure
-predictive-maintenance-project/
-
-├── app.py                     # Main Streamlit application with ANN/LSTM logic
-
-├── requirements.txt           # All dependencies
-
-└── README.md                  # Documentation
-
-
----
-
-## 📦 Installation & Run Instructions
-
-### 1️⃣ Clone the repository
+## 📁 Project Structure
 
 ```bash
-git clone https://github.com/yourusername/predictive-maintenance-project
+predictive-maintenance-project/
+│
+├── app.py             # Streamlit application (ANN + LSTM logic)
+├── requirements.txt  # Dependencies
+└── README.md         # Documentation
 
 ```
----
-### 2️⃣ Navigate into the directory
+
+## 🔄 Workflow
+```bash
+
+User → Upload Dataset → Auto Detection
+                          ↓
+        ┌─────────────────────────────┐
+        │   Classification → ANN      │
+        │   Regression → LSTM         │
+        └─────────────────────────────┘
+                          ↓
+                  Model Training
+                          ↓
+                Performance Metrics
+                          ↓
+               Real-Time Predictions
+```
+
+## 🚀 Getting Started
+🔹 Clone Repository
+```bash
+git clone https://github.com/yourusername/predictive-maintenance-project
+```
+
+🔹 Navigate to Directory
 ```bash
 cd predictive-maintenance-project
 ```
----
-### 3️⃣ Create a virtual environment
+
+🔹 Create Virtual Environment
 ```bash
 python -m venv venv
 ```
----
-### 4️⃣ Activate the environment
 
-| OS          | Command                    |
-| ----------- | -------------------------- |
-| Windows     | `.\venv\Scripts\activate`  |
-| Linux/macOS | `source venv/bin/activate` |
-
----
-
-### 5️⃣ Install dependencies
+🔹 Activate Environment
+```bash
+Windows: .\venv\Scripts\activate
+Linux/macOS: source venv/bin/activate
 ```
+
+🔹 Install Dependencies
+```bash
 pip install -r requirements.txt
 ```
----
-### 6️⃣ Run the Streamlit App
-```
+
+🔹 Run Application
+```bash
 streamlit run app.py
 ```
----
 
-### ⭐ Your browser will open automatically at:
-```
+🌐 Application URL
+```bash
 http://localhost:8501
 ```
 ---
-### ▶️ Usage
-### 🔹 Step 1 — Upload Dataset
+## ▶️ Usage
 
-Click “Upload Dataset (.txt or .csv)” and upload either:
 
-AI4I 2020 Predictive Maintenance dataset (CSV)
+🔹 Step 1 — Upload Dataset
+     AI4I 2020 dataset (CSV)
+     NASA C-MAPSS dataset (TXT)
 
-NASA C-MAPSS dataset (TXT)
+🔹 Step 2 — Train Model
+Click Train Predictive Model (Auto-Detect)
 
-### 🔹 Step 2 — Train the Model
+System performs:
 
-Click “Train Predictive Model (Auto-Detect)”
-The system will:
+Dataset identification
 
-Identify dataset type
+Preprocessing
 
-Preprocess data
+Model training (ANN / LSTM)
 
-Train ANN (classification) or LSTM (regression)
+Performance evaluation
 
-Display performance metrics
+🔹 Step 3 — Real-Time Prediction
+Adjust sliders (temperature, vibration, speed, load)
 
-### 🔹 Step 3 — Real-Time Prediction
+Click:
 
-## Using the prediction panel:
+  Predict Failure Risk
 
-Adjust sliders for temperature, vibration, speed, load
+  Predict RUL
 
-Click “Predict Failure Risk” or “Predict RUL”
-
-📊 Output will appear instantly on the dashboard.
+Results are displayed instantly on the dashboard.
 
 ---
-### 💬 Sample Inputs & Outputs
+
+## 📊 Sample Inputs & Outputs
 
 Upload: AI4I_2020.csv
 
 Upload: C-MAPSS_TRAIN_FD001.txt
 
-Adjust sliders for simulated machine readings
+Adjust sensor values
 
-Check predicted RUL or Failure Probability
-
-<img width="1919" height="908" alt="Screenshot 2025-12-04 144523" src="https://github.com/user-attachments/assets/194233ce-3c38-4546-9ad1-713a844c52da" />
-<img width="1750" height="637" alt="Screenshot 2025-12-04 150858" src="https://github.com/user-attachments/assets/1e7d50ef-a8f4-42ed-93b3-730108418662" />
-<img width="1751" height="526" alt="Screenshot 2025-12-04 150909" src="https://github.com/user-attachments/assets/5a873696-7a7d-4665-89eb-9b118fc717a4" />
-<img width="1752" height="436" alt="Screenshot 2025-12-04 150920" src="https://github.com/user-attachments/assets/e3b33261-dd9b-44f1-8ff0-5b8c3450c7f4" />
-<img width="1357" height="608" alt="Screenshot 2025-12-04 150934" src="https://github.com/user-attachments/assets/ed4ef95f-9bde-464c-b875-fd3815c2d99f" />
+View predicted failure probability or RUL
 
 ---
-### 📜 License
-This project is licensed under the MIT License — free to use, modify, improve, and distribute with proper credit.
+## 📜 License
+
+This project is licensed under the MIT License — free to use, modify, and distribute with proper credit.
 
 ---
-### 👨‍💻 Developed By
 
-Chaitanya Bhosale
+## 👨‍💻 Author
+
+## Chaitanya Bhosale
 
 🔗 GitHub: https://github.com/Chaitanya5068
 
 🔗 LinkedIn: https://www.linkedin.com/in/chaitanya-bhosale
 
-
-
-
+---
