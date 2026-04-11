@@ -67,7 +67,7 @@ def load_data(uploaded_file):
     elif file_extension == '.txt':
         # Try space-separated load (typical for NASA C-MAPSS)
         try:
-            df = pd.read_csv(io.StringIO(data), sep='\s+', header=None)
+            df = pd.read_csv(io.StringIO(data), sep=r'\s+', header=None)
             df = df.dropna(axis=1, how='all')
             # If column count matches NASA, assign NASA column names
             if df.shape[1] == len(RUL_COLUMNS):
@@ -75,7 +75,7 @@ def load_data(uploaded_file):
             return df
         except Exception:
             # Fallback for generic text file load
-            return pd.read_csv(io.StringIO(data), sep='\s+')
+            return pd.read_csv(io.StringIO(data), sep=r'\s+')
 
     return None
 
