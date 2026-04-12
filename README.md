@@ -1,9 +1,9 @@
-# 🚀 AI-Powered Predictive Maintenance System (ANN + LSTM + Streamlit)
+# 🚀 AI-Powered Predictive Maintenance System (ML + Streamlit)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-ANN%20%7C%20LSTM-blueviolet?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Classification%20%7C%20Prediction-blueviolet?style=for-the-badge">
   <img src="https://img.shields.io/badge/Framework-Streamlit-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Deep%20Learning-TensorFlow-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Visualization-Plotly%20%7C%20Matplotlib-red?style=for-the-badge">
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
 </p>
 
@@ -11,31 +11,27 @@
 
 ## 🌟 Project Overview
 
-This project presents an **intelligent Predictive Maintenance System** built using **Machine Learning and Deep Learning techniques**.
+This project presents an **intelligent Predictive Maintenance System** built using **Machine Learning techniques with an interactive Streamlit dashboard**.
 
-The system automatically identifies whether the uploaded dataset is for:
-- **Failure Classification**, or
-- **Remaining Useful Life (RUL) Prediction**
+The system allows users to:
 
-Based on this detection, it trains:
-- **ANN (Artificial Neural Network)** for static sensor data  
-- **LSTM (Long Short-Term Memory)** for time-series data  
-
-With optimization techniques like **Adam Optimizer** and **Early Stopping**, the system achieves strong performance with:
-- High Recall  
-- High R² Score  
-- Low RMSE  
-
-An interactive **Streamlit interface** enables dataset upload, model training, and real-time predictions.
+* Upload datasets (CSV / Excel / TXT)
+* Train machine learning models
+* Analyze failure patterns
+* Generate reports (PDF with graphs)
+* Perform real-time predictions
 
 ---
 
 ## 🎯 Objective
 
-✔ Predict machine failure (classification)  
-✔ Estimate Remaining Useful Life (RUL) (regression)  
-✔ Support ANN and LSTM models  
-✔ Enable real-time predictions via web UI  
+✔ Predict machine failure (classification)
+
+✔ Provide interactive analytics dashboard
+
+✔ Generate downloadable PDF reports
+
+✔ Enable real-time predictions via web UI
 
 ---
 
@@ -45,61 +41,65 @@ An interactive **Streamlit interface** enables dataset upload, model training, a
 
 ### 🔍 Architecture Highlights
 
-- Automatic dataset detection (AI4I / NASA C-MAPSS)  
-- ANN model for classification tasks  
-- LSTM model for regression tasks  
-- Streamlit-based interactive interface  
-- Real-time prediction system  
+* Dataset upload and preprocessing
+* Machine learning model training (Logistic Regression)
+* Interactive dashboard (Streamlit)
+* Graph visualization (Plotly + Matplotlib)
+* PDF report generation (ReportLab)
 
 ---
 
 ## 🧠 Core Features
 
-### 🔹 Dataset Auto-Detection
-- Detects dataset type automatically  
-- Switches between classification and regression  
+### 🔹 Dataset Upload & Processing
+
+* Supports CSV, Excel, and TXT files
+* Automatic data parsing and validation
 
 ---
 
-### 🔹 ANN Model (Failure Classification)
-- Multi-layer neural network  
-- Adam optimizer  
-- Early stopping  
+### 🔹 Machine Learning Model
+
+* Logistic Regression model
+* Feature scaling using StandardScaler
+* Classification report (Precision, Recall, Accuracy)
 
 ---
 
-### 🔹 LSTM Model (RUL Prediction)
-- Handles sequential data  
-- Learns temporal patterns  
-- Predicts Remaining Useful Life  
+### 🔹 Interactive Dashboard (Streamlit)
+
+* Dataset preview
+* KPI metrics (Rows, Columns, Failures)
+* Failure distribution visualization
 
 ---
 
-### 🔹 Interactive Web Interface (Streamlit)
-- Upload dataset  
-- Train model  
-- Real-time prediction using sliders  
+### 🔹 Prediction System
+
+* User input via UI fields
+* Real-time prediction with confidence score
+* Risk indicator (Failure / Healthy)
 
 ---
 
-### 🔹 Performance Metrics
+### 🔹 Report Generation
 
-| Task | Metrics |
-|------|--------|
-| Classification | Accuracy, Precision, Recall |
-| Regression | R² Score, RMSE |
+* Summary statistics
+* Failure analysis
+* Graph embedded in PDF
+* Downloadable report
 
 ---
 
 ## ⚙️ Technologies Used
 
-| Category | Tools |
-|----------|------|
-| Machine Learning / Deep Learning | TensorFlow, Keras |
-| Data Processing | pandas, numpy |
-| Visualization | matplotlib, seaborn |
-| Web Deployment | Streamlit |
-| Optimization | Adam Optimizer |
+| Category         | Tools              |
+| ---------------- | ------------------ |
+| Machine Learning | scikit-learn       |
+| Data Processing  | pandas, numpy      |
+| Visualization    | plotly, matplotlib |
+| Web Deployment   | streamlit          |
+| Reporting        | reportlab          |
 
 ---
 
@@ -108,110 +108,114 @@ An interactive **Streamlit interface** enables dataset upload, model training, a
 ```bash
 predictive-maintenance-project/
 │
-├── app.py             # Streamlit application (ANN + LSTM logic)
-├── requirements.txt  # Dependencies
-└── README.md         # Documentation
-
+├── app.py             # Streamlit application (ML + Dashboard + PDF)
+├── requirements.txt   # Dependencies
+├── README.md          # Documentation
+└── .gitignore         # Ignored files
 ```
 
-## 🔄 Workflow
-```bash
+---
 
-User → Upload Dataset → Auto Detection
+## 🔄 Workflow
+
+```bash
+User → Upload Dataset → Preprocessing
                           ↓
-        ┌─────────────────────────────┐
-        │   Classification → ANN      │
-        │   Regression → LSTM         │
-        └─────────────────────────────┘
-                          ↓
-                  Model Training
+                Model Training
                           ↓
                 Performance Metrics
                           ↓
-               Real-Time Predictions
+            Visualization + Dashboard
+                          ↓
+              Prediction + PDF Report
 ```
 
+---
+
 ## 🚀 Getting Started
+
 🔹 Clone Repository
+
 ```bash
-git clone https://github.com/yourusername/predictive-maintenance-project
+git clone https://github.com/Chaitanya5068/predictive-maintenance-project
 ```
 
 🔹 Navigate to Directory
+
 ```bash
 cd predictive-maintenance-project
 ```
 
 🔹 Create Virtual Environment
+
 ```bash
 python -m venv venv
 ```
 
 🔹 Activate Environment
+
 ```bash
-Windows: .\venv\Scripts\activate
+Windows: .\venv\Scripts\activate  
 Linux/macOS: source venv/bin/activate
 ```
 
 🔹 Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
 🔹 Run Application
+
 ```bash
 streamlit run app.py
 ```
 
 🌐 Application URL
+
 ```bash
-http://localhost:8501
+https://ifwqnnb9jyeqcwyfxftn4v.streamlit.app/
 ```
+
 ---
+
 ## ▶️ Usage
 
-
 🔹 Step 1 — Upload Dataset
-     AI4I 2020 dataset (CSV)
-     NASA C-MAPSS dataset (TXT)
+
+* CSV / Excel / TXT supported
 
 🔹 Step 2 — Train Model
-Click Train Predictive Model (Auto-Detect)
 
-System performs:
+* Click **Train Model**
+* System performs preprocessing and training
 
-Dataset identification
+🔹 Step 3 — Analyze Dashboard
 
-Preprocessing
+* View metrics and graphs
+* Failure distribution visualization
 
-Model training (ANN / LSTM)
+🔹 Step 4 — Prediction
 
-Performance evaluation
+* Enter feature values
+* Get failure probability and status
 
-🔹 Step 3 — Real-Time Prediction
-Adjust sliders (temperature, vibration, speed, load)
+🔹 Step 5 — Generate Report
 
-Click:
-
-  Predict Failure Risk
-
-  Predict RUL
-
-Results are displayed instantly on the dashboard.
+* View summary
+* Download PDF report
 
 ---
 
-## 📊 Sample Inputs & Outputs
+## 📊 Sample Outputs
 
-Upload: AI4I_2020.csv
-
-Upload: C-MAPSS_TRAIN_FD001.txt
-
-Adjust sensor values
-
-View predicted failure probability or RUL
+* Failure Distribution Graph
+* Classification Report
+* PDF Report with Graphs
+* Real-time Prediction Output
 
 ---
+
 ## 📜 License
 
 This project is licensed under the MIT License — free to use, modify, and distribute with proper credit.
@@ -220,10 +224,14 @@ This project is licensed under the MIT License — free to use, modify, and dist
 
 ## 👨‍💻 Author
 
-## Chaitanya Bhosale
+**Chaitanya Bhosale**
 
 🔗 GitHub: https://github.com/Chaitanya5068
 
 🔗 LinkedIn: https://www.linkedin.com/in/chaitanya-bhosale
 
 ---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
